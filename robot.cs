@@ -1,9 +1,8 @@
-<ScriptMeta>
-    <using>System</using>
-    <using>System.IO</using>
-    <using>MinecraftClient.CommandHandler</using>
-    <scr>MCC.LoadBot(new RobotCommandBot());</scr>
-</ScriptMeta>
+////MCCScript 1.0
+//using System
+//using System.IO
+//using MinecraftClient.CommandHandler
+//MCC.LoadBot(new RobotCommandBot());
 
 
 public class RobotCommandBot : ChatBot
