@@ -1,8 +1,6 @@
-scriptmeta
-{
-    DataPath.Init("linelog");
-    MCC.LoadBot(new PlayerTimeLogger());
-}
+//MCCScript 1.0
+//DataPath.Init("linelog");
+//MCC.LoadBot(new PlayerTimeLogger());
 
 class PlayerTimeLogger : ChatBot
 {
