@@ -1,4 +1,4 @@
-////MCCScript 1.0
+//MCCScript 1.0
 //using System
 //using System.IO
 //using MinecraftClient.CommandHandler
