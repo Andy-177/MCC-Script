@@ -2,7 +2,7 @@
 //using System
 //using System.IO
 //using MinecraftClient.CommandHandler
-//MCC.LoadBot(new RobotCommandBot());
+MCC.LoadBot(new RobotCommandBot());
 
 
 public class RobotCommandBot : ChatBot
